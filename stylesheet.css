@@ -18,7 +18,6 @@
   --border: #d8dee4;
   --input-bg: #ffffff;
   --hover-bg: #f3f4f6;
-  --panel: #f6f8fa;
   --backdrop: rgba(20, 20, 20, 0.18);
   --backdrop-strong: rgba(20, 20, 20, 0.55);
   --shadow: rgba(0, 0, 0, 0.18);
@@ -41,7 +40,6 @@
   --border: #2d333b;
   --input-bg: #0f1115;
   --hover-bg: #222731;
-  --panel: #161a20;
   --backdrop: rgba(0, 0, 0, 0.4);
   --backdrop-strong: rgba(0, 0, 0, 0.7);
   --shadow: rgba(0, 0, 0, 0.6);
@@ -65,7 +63,6 @@
     --border: #2d333b;
     --input-bg: #0f1115;
     --hover-bg: #222731;
-  --panel: #161a20;
     --backdrop: rgba(0, 0, 0, 0.4);
     --backdrop-strong: rgba(0, 0, 0, 0.7);
     --shadow: rgba(0, 0, 0, 0.6);
@@ -454,11 +451,16 @@ html:not(.has-js) .contact-panel:target {
 .paper {
   display: grid;
   grid-template-columns: 25% 1fr;
-  align-items: center;
+  align-items: start;
+  margin: 0 20px;
+}
+
+.paper + .paper {
+  border-top: 1px solid var(--border);
 }
 
 .paper-thumb {
-  padding: 20px;
+  padding: 24px 24px 24px 0;
 }
 
 .paper-thumb img {
@@ -478,66 +480,10 @@ html:not(.has-js) .contact-panel:target {
 
 .paper-body {
   min-width: 0;
-}
-
-.paper-tag {
-  display: none;
-}
-
-.paper-abstract > summary {
-  display: none;
-}
-
-.paper-abstract p:first-of-type {
-  margin-top: 12px;
-}
-
-/* Option A: hairline dividers */
-.cards-a .paper,
-.cards-c .paper {
-  align-items: start;
-  margin: 0 20px;
-}
-
-.cards-a .paper + .paper,
-.cards-c .paper + .paper {
-  border-top: 1px solid var(--border);
-}
-
-.cards-a .paper-thumb,
-.cards-c .paper-thumb {
-  padding: 24px 24px 24px 0;
-}
-
-.cards-a .paper-body,
-.cards-c .paper-body {
   padding: 20px 0;
 }
 
-/* Option B: soft panel */
-.cards-b .papers {
-  display: grid;
-  gap: 16px;
-  padding: 0 20px;
-}
-
-.cards-b .paper {
-  align-items: start;
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  background-color: var(--panel);
-}
-
-.cards-b .paper-body {
-  padding: 18px 20px 18px 0;
-}
-
-.cards-b .paper-thumb img {
-  border-radius: 4px;
-}
-
-/* Option C: hairlines plus venue tag and collapsible abstract */
-.cards-c .paper-tag {
+.paper-tag {
   display: block;
   margin-bottom: 2px;
   color: var(--muted);
@@ -547,11 +493,11 @@ html:not(.has-js) .contact-panel:target {
   text-transform: uppercase;
 }
 
-.cards-c .paper-abstract {
+.paper-abstract {
   margin-top: 6px;
 }
 
-.cards-c .paper-abstract > summary {
+.paper-abstract > summary {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -561,11 +507,11 @@ html:not(.has-js) .contact-panel:target {
   list-style: none;
 }
 
-.cards-c .paper-abstract > summary::-webkit-details-marker {
+.paper-abstract > summary::-webkit-details-marker {
   display: none;
 }
 
-.cards-c .paper-abstract > summary::before {
+.paper-abstract > summary::before {
   content: "";
   width: 6px;
   height: 6px;
@@ -575,15 +521,16 @@ html:not(.has-js) .contact-panel:target {
   transition: transform 0.15s ease;
 }
 
-.cards-c .paper-abstract[open] > summary::before {
+.paper-abstract[open] > summary::before {
   transform: rotate(45deg);
 }
 
-.cards-c .paper-abstract > summary:hover {
+.paper-abstract > summary:hover,
+.paper-abstract > summary:focus-visible {
   color: var(--link-hover);
 }
 
-.cards-c .paper-abstract p:first-of-type {
+.paper-abstract p:first-of-type {
   margin-top: 8px;
 }
 
@@ -616,35 +563,16 @@ html:not(.has-js) .contact-panel:target {
 
   .paper {
     grid-template-columns: 1fr;
-    padding: 16px;
-  }
-
-  .paper-thumb {
-    padding: 0 0 12px;
-  }
-
-  .cards-a .paper,
-  .cards-c .paper {
     margin: 0 16px;
     padding: 20px 0;
   }
 
-  .cards-a .paper-thumb,
-  .cards-c .paper-thumb {
+  .paper-body {
+    padding: 0;
+  }
+
+  .paper-thumb {
     padding: 0 0 12px;
-  }
-
-  .cards-a .paper-body,
-  .cards-c .paper-body {
-    padding: 0;
-  }
-
-  .cards-b .papers {
-    padding: 0 16px;
-  }
-
-  .cards-b .paper-body {
-    padding: 0;
   }
 
   .paper-thumb img {
