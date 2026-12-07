@@ -23,13 +23,10 @@
 <body>
 
   
-  <table style="width:100%;max-width:1000px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-    <tr style="padding:0px">
-      <td style="padding:0px">
+  <main class="page">
         <!--Header section-->
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr style="padding:0px">
-            <td style="padding:2.5%;width:63%;vertical-align:middle">
+        <header class="intro">
+            <div class="intro-text">
               <p style="text-align:center">
                 <name>Divas Subedi</name>
               </p>
@@ -49,19 +46,16 @@
                 <a href="https://www.linkedin.com/in/d-subedi/" target="_blank">LinkedIn</a> &nbsp/&nbsp
                 <a href="https://github.com/dsubedi753/" target="_blank">Github</a>
               </p>
-            </td>
-            <td style="padding:2.5%;width:40%;max-width:40%">
-              <a href="images/ds.jpg" target="_blank"><img style="width:120%;max-width:120%" alt="Portrait of Divas Subedi" src="images/ds.jpg"></a>
-            </td>
-          </tr>
-        </tbody></table>
+            </div>
+            <div class="intro-photo">
+              <a href="images/ds.jpg" target="_blank"><img alt="Portrait of Divas Subedi" src="images/ds.jpg"></a>
+            </div>
+        </header>
         <!--End of header section-->
 
         <!--News section-->
 
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr>
-          <td style="padding:20px;width:100%;vertical-align:middle">
+        <section class="section">
             <heading>Recent News</heading>
             <p>
               <ul>
@@ -80,31 +74,25 @@
                 <!-- <li>October 2020: Our conference paper, <a href="https://ieeexplore.ieee.org/abstract/document/9398364" target="_blank">Contact Sensing via Active Oscillatory Actuation</a> published at <a href="http://icmra.org/index.html" target="_blank">2020 IEEE International Conference on Mechatronics, Robotics and Automation (ICMRA)</a>.</li> -->
               </ul>
             </p>
-          </td>
-          </tr>
-        </tbody></table>
+        </section>
 
         <!--End of News section-->
 
         <!--Research Section-->        
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-            <td style="padding:20px;width:100%;vertical-align:middle">
+        <section class="section">
               <heading>Published Research Projects</heading>
               <p>
                 
               </p>
-            </td>
-          </tr>
-        </tbody></table>
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+        </section>
+        <div class="papers">
 
 
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
+          <div class="paper">
+            <div class="paper-thumb">
               <img src="images/C7.png" alt="Signature stylus pipeline from hardware setup to neural network classification" width="250" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
+            </div>
+            <div class="paper-body">
               <a href="https://ieeexplore.ieee.org/document/10196285" id="C7" target="_blank">
                 <papertitle>Biometric Signature Authentication with Low Cost Embedded Stylus</papertitle>
               </a>
@@ -121,14 +109,14 @@
                 The pen captures initial data of the motion while performing the signature, which is then processed through signal techniques to create interpretable features. These features train a neural network to authenticate user.
                 In this iteration, the temporal and spatial distribution of energy while performing signature is used to determine if the signature is authentic or not.
               </p>
-            </td>
-          </tr>
+            </div>
+          </div>
 
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
+          <div class="paper">
+            <div class="paper-thumb">
               <img src="images/C6.png" alt="Scatter plots and histograms of camera trajectory metrics" width="250" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
+            </div>
+            <div class="paper-body">
               <a href="https://ieeexplore.ieee.org/document/10130237" id="C6" target="_blank">
                 <papertitle>Smoothness Constrained Curiosity Driven Multicamera Trajectory Optimization for Robot-Assisted Minimally Invasive Surgery</papertitle>
               </a>
@@ -140,14 +128,14 @@
               <a href="data/C6/ISMR_2023.pdf" target="_blank">paper</a>
               <p></p>
               <p>This work presents a curiosity driven camera positioning algorithm for multicamera systems in robot-assisted minimally invasive laparoscopic procedures. Building on prior curiosity driven movement algorithms, a jerk-minimization term is introduced in the extrinsic curiosity reward function to improve trajectory smoothness. The approach is benchmarked against six baseline algorithms using visual and motion metrics, evaluated on a laparoscopic simulation with dynamic tissue, simulated breathing, and virtual tool-tissue interactions.</p>
-            </td>
-          </tr>
+            </div>
+          </div>
 
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
+          <div class="paper">
+            <div class="paper-thumb">
               <img src="images/C5.png" alt="Inertial sensing stylus held while signing" width="250" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
+            </div>
+            <div class="paper-body">
               <a href="https://ieeexplore.ieee.org/document/9871781" id="C5" target="_blank">
                 <papertitle>Inertial-Measurement- Based Biometric Authentication of Handwritten Signature</papertitle>
               </a>
@@ -161,18 +149,18 @@
               <a href="data/C5/EMBC_2022_poster.pdf" target="_blank">poster</a> 
               <p></p>
               <p>The project proposes a writing stylus that authenticates users through unique inertial signature detection, leveraging the individuality of handwritten signatures. It features dual triaxial accelerometers to analyze stroke style, and writing speed, creating a distinct signature profile. The profile is used to determine if the signature is fake or not. Preliminary studies show a high accuracy of 95.7%, 100% sensitivity, and 90% recall, indicating its effectiveness in user identification and potential in enhancing cybersecurity.</p>
-            </td>
-          </tr>
+            </div>
+          </div>
 
 
 
 
 
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
+          <div class="paper">
+            <div class="paper-thumb">
               <img src="images/C4.png" alt="Violin plots of MFCC features for each contact location" width="250" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
+            </div>
+            <div class="paper-body">
               <a href="https://ieeexplore.ieee.org/document/9708753" id="C4" target="_blank">
                 <papertitle>Contact Localization via Active Oscillatory Actuation</papertitle>
               </a>
@@ -186,15 +174,15 @@
               <a href="data/C4/SII_2022_present.pdf" target="_blank">presentation</a>
               <p></p>
               <p>This work is extension of <a href="#C3">previous iteration of contact sensing project</a>. In addition to expansion of feature space in baseline approach, MFCC are used to create better features. With more contact locations and features, the proposed method is promising, as it presents more complexity and discrimination at higher granularity of localization with higher accuracy.</p>
-            </td>
-          </tr>
+            </div>
+          </div>
           
 
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
+          <div class="paper">
+            <div class="paper-thumb">
               <img src="images/J1.png" alt="Histograms of task completion time and steps from the telelocomotion user study" width="250" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
+            </div>
+            <div class="paper-body">
               <a href="https://www.mdpi.com/2076-3417/11/1/194/htm" id="J1" target="_blank">
                 <papertitle>Telelocomotion-Remotely Operated Legged Robots</papertitle>
               </a>
@@ -208,15 +196,15 @@
               <p>This work introduces the idea of extending teleoperation
                 to enable real time human remote control of legged robots, or telelocomotion, to traverse challenging
                 terrain. A haptic telelocomotion interface was developed. Two within-user studies validate the proof-of-concept interface and our results are promising to the use of haptic feedback for telelocomotion in complex traversal tasks. This work builds on our 2020 IRC poster paper.</p>
-            </td>
-          </tr>
+            </div>
+          </div>
 
 
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
+          <div class="paper">
+            <div class="paper-thumb">
               <img src="images/C3.png" alt="Contact sensing probe with eccentric rotating mass and accelerometer" width="250" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
+            </div>
+            <div class="paper-body">
               <a href="https://ieeexplore.ieee.org/abstract/document/9398364" id="C3" target="_blank">
                 <papertitle>Contact Sensing via Active Oscillatory Actuation</papertitle>
               </a>
@@ -228,14 +216,14 @@
               <a href="data/C3/ICMRA_2020.pdf" target="_blank">paper</a> 
               <p></p>
               <p>In this work, a contact sensor that is minimally intrusive and can be subsumed into extant devices is prototyped and tested. Oscillatory acceleration data is collected and subsequently used to train and classify different contact locations using frequency-based features. Three separate classes are distinguished according to contact location. Results are promising and show excellent classification of both contact and contact location.</p>
-            </td>
-          </tr>
+            </div>
+          </div>
 
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
+          <div class="paper">
+            <div class="paper-thumb">
               <img src="images/C2.png" alt="Pipeline of 3D reconstruction, tissue deformation analysis, and bilateral teleoperation" width="250" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
+            </div>
+            <div class="paper-body">
               <a href="https://ieeexplore.ieee.org/abstract/document/9176658" id="C2" target="_blank">
                 <papertitle>Characterizing limits of vision-based force feedback in simulated surgical tool-tissue interaction</papertitle>
               </a>
@@ -247,13 +235,13 @@
               <a href="data/C2/EMBC_2020.pdf" target="_blank">paper</a> 
               <p></p>
               <p>This work attempts to empirically evaluate the degree to which haptic feedback may deviate from ground truth yet result in acceptable teleoperated performance in a simulated RMIS-based palpation task. A preliminary user-study is conducted to verify the utility of the simulation platform, and the results of this work have implications in haptic feedback for RMIS and inform guidelines for vision-based tool-tissue force estimation.</p>
-            </td>
-          </tr>
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            </div>
+          </div>
+          <div class="paper">
+            <div class="paper-thumb">
               <img src="images/C1.png" alt="Simulated MOSFET conduction band energy" width="250" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
+            </div>
+            <div class="paper-body">
               <a href="https://www.comsol.com/paper/mosfet-channel-engineering-and-scaling-study-using-comsol-multiphysics-simulatio-81601" id="COMSOL_conf" target="_blank">
                 <papertitle>MOSFET Channel Engineering and Scaling Study using COMSOL Multiphysics® Simulation Software</papertitle>
               </a>
@@ -269,29 +257,25 @@
               <a href="data/C1/COMSOL_2019_presentation.pptx" target="_blank">presentation</a>
               <p></p>
               <p>The effect of constant-field scaling on a FIBMOS (focused-ion-beam metal-oxide-semiconductor) device compared to the conventional MOSFET (metal-oxide-semiconductor field-effect transistor) is studied in this paper. A narrow P+ region with a higher doping concentration than the substrate is implanted next to the source region to implement FIBMOS. The simulation is conducted on a conventional MOSFET as well as a FIBMOS transistor for 122.5-nm, 175-nm, 245-nm, and 350-nm channel-length devices. The simulations show that the FIBMOS device demonstrates greater threshold voltage stability upon channel length variation, improved output resistance, greater resistance to the punch-through effect, and reduced hot electron degradation. </p>
-            </td>
-          </tr>
-        </tbody></table>
+            </div>
+          </div>
+        </div>
         <!--End of research section-->
 
         <!--Posters and Technical Papers Section-->
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-            <td style="padding:20px;width:100%;vertical-align:middle">
+        <section class="section">
               <heading>Posters and Technical Papers</heading>
               <p>
 
               </p>
-            </td>
-          </tr>
-        </tbody></table>
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+        </section>
+        <div class="papers">
 
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
+          <div class="paper">
+            <div class="paper-thumb">
               <img src="images/I2.png" alt="Diagram of phonon and charge signals from a dark matter interaction in a superconducting sensor" width="250" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
+            </div>
+            <div class="paper-body">
               <a href="data/I2/FNAL_2022_QSDM_paper.pdf" id="I2" target="_blank">
                 <papertitle>Quantum Sensor for Detection of Dark Matter</papertitle>
               </a>
@@ -309,14 +293,14 @@
               <p>I developed a Monte Carlo simulation framework using Geant4 with the G4CMP library to model charge generation, phonon transport, and phonon collection in a simplified MKID detector geometry. Python was used to generate batch simulation macros, manage parameter sweeps (energy, interaction position, momentum), and perform data analysis and visualization.</p>
 
               <p>The simulations produced spatial phonon hit profiles, collection time distributions, and energy spectra at the superconducting electrode, enabling characterization of detector response and sensitivity limits. This work helped identify modeling limitations in current G4CMP implementations and informed future detector and simulation refinements for sub-meV resolution dark matter searches.</p>
-            </td>
-          </tr>
+            </div>
+          </div>
 
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
+          <div class="paper">
+            <div class="paper-thumb">
               <img src="images/I1.jpg" alt="Diagram of the DUNE experiment from Fermilab to the Sanford Underground Research Facility" width="250" style="border-style: none">
-            </td>
-            <td width="75%" valign="middle">
+            </div>
+            <div class="paper-body">
               <a href="data/I1/FNAL_2021_GIZMo_paper.pdf" id="I1" target="_blank">
                 <papertitle>GIZMo for DUNE at LBNF</papertitle>
               </a>
@@ -331,16 +315,14 @@
               <p></p>
               <p>This project involved the design and implementation of GIZMo (Ground Impedance Monitor) for the DUNE far detector, which requires a strict single-point grounding scheme to maintain low-noise operation. GIZMo monitors the impedance between detector ground and building ground in real time to detect unintended ground connections.</p>
               <p>I developed the signal processing and impedance estimation pipeline using lock-in amplifier techniques, including quadrature demodulation and phase-based estimation. The system was modeled in LTSpice to study parasitic effects and select operating frequencies. I built Python tools using SciPy for simulation, calibration, and nonlinear optimization of circuit parameters, including modeling a saturable inductor. The final system was deployed on a Zynq SoC, combining FPGA-based timing control with Linux-based Python DSP for real-time monitoring and alerts.</p>
-            </td>
-          </tr>
+            </div>
+          </div>
 
-        </tbody></table>
+        </div>
         <!--End of Poster and Technical Papers section-->
 
         <!--Coursework Reports section-->
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr>
-            <td style="padding:20px;width:100%;vertical-align:middle">
+        <section class="section">
               <heading>Undergraduate Reports</heading>
               <p>
                 Writing from my physics coursework at <a href="https://www.trincoll.edu" target="_blank">Trinity College</a>, where my interest in quantum computing started.
@@ -352,9 +334,7 @@
                   <li><a href="data/PremPaper/PHYS232.pdf" target="_blank">Quantum Computing and Encryption</a> — PHYS 232, Optics and Modern Physics, 2019. My first writing on the subject, covering the classical and quantum computing models, RSA, Shor's algorithm, and the Sycamore and IBM-Q machines.</li>
                 </ul>
               </p>
-            </td>
-          </tr>
-        </tbody></table>
+        </section>
         <!--End of Coursework Reports section-->
 
         <!--Project Section-->        
@@ -391,9 +371,7 @@
         <!--End of Project section-->
 
         <!--Service section-->
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr>
-          <td style="padding:20px;width:100%;vertical-align:middle">
+        <section class="section">
             <heading>Services</heading>
             <p>
               <ul>
@@ -415,15 +393,11 @@
                     </ul>
                 </ul>
             </p>
-          </td>
-        </tr>
-        </tbody></table>
+        </section>
         <!--End of Service section-->
         
         <!--Honors section-->
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr>
-            <td style="padding:20px;width:100%;vertical-align:middle">
+        <section class="section">
               <heading> Honors</heading>
               <p>
                 <ul>
@@ -436,14 +410,10 @@
                   <li><a href="https://www.trincoll.edu/news/high-achieving-seniors-named-presidents-fellows-for-2021-2022/" target="_blank">President's Fellow for Physics</a></li>
                   </ul>
               </p>
-            </td>
-          </tr>
-        </tbody></table>
+        </section>
         <!--End of Honors section-->
 
-      </td>
-    </tr>
-  </table>
+  </main>
 
 
   <p style="text-align:right;font-size:small;">Template from Jon Barron's <a href="https://jonbarron.info/" target="_blank">webpage</a>. &nbsp; &nbsp; &nbsp;</p>
